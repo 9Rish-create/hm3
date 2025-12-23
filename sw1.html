@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const user = {
+            firstName: 'Ivan',
+            lastName: 'Ivanov',
+        }
+
+        class User {
+            constructor(firstName, lastName) {
+                this.firstName = firstName;
+                this.lastName = lastName;
+            }
+        
+
+            getFullName() {
+                return `${this.firstName} ${this.lastName}`
+            }
+        }
+        const user1 = new User('Ivan', 'Ivanov')
+        console.log(user1.getFullName())
+        
+        const user2 = new User('Petr', 'Petrov')
+        console.log(user2.getFullName());
+    </script>
+</body>
+</html>

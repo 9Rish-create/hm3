@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Entity{
+            constructor(id,createdAt,updatedAt) {
+                this.id = id;
+                this,createdAt = createdAt;
+                this.updatedAt = updatedAt;
+            }
+            
+            getId(){
+                return this.id;
+            }
+
+        }
+
+        class Post extends Entity {
+            constructor(id,createdAt,updatedAt, title, subtitle, content) {
+                super(id,createdAt,updatedAt);
+                this.title = title;
+                this.subtitle = subtitle;
+                this.content = content;
+            }
+            
+            
+            
+        }
+
+        class User  extends Entity{
+        
+            constructor(id,createdAt,updatedAt, email, password, firstName) {
+                super(id,updatedAt);
+                this.email = email;
+                this.password = password;
+                this.firstName = firstName;
+                this.createdAt = 234;
+        
+        }
+
+    }
+        const post = new Post(1,1,1,1,1,1,);
+
+        const user = new User(1,1,1,1,1,1,)
+
+        console.log(user , post)
+        console.log(user.getId())
+    </script>
+</body>
+</html>

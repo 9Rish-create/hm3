@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        class Auto {
+            constructor(name,label,year) {
+                this.name = name;
+                this.label = label;
+                this.year = year;
+            }
+        }
+
+        class BMWAuto extends Auto {
+            getName(){
+                return `${this.name}, ${this.label}, ${this.year} `
+            }
+        }
+
+        class AudiAuto extends Auto {
+            getName(){
+                return `${this.name}/ ${this.label}/ ${this.year} `
+            }
+        }
+
+        class LadaAuto extends Auto {
+            getName(){
+                return `${this.name} ${this.label} ${this.year} `
+            }
+        }
+
+        const autos = [
+            new BMWAuto('5', 'BMW', 2020),
+            new AudiAuto('Q#', 'Audi', 2019),
+            new LadaAuto('3', 'Lada', 2019)
+        ]
+
+        const getSpec = autos => autos.map(
+        auto => auto.getName()
+        );
+
+        const spec = getSpec(autos);
+        console.log(spec)
+
+
+    </script>
+</body>
+</html>
